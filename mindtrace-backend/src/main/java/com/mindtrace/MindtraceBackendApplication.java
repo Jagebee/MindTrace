@@ -1,0 +1,13 @@
+package com.mindtrace;
+
+import org.springframework.boot.SpringApplication;
+import org.springframework.boot.autoconfigure.SpringBootApplication;
+
+@SpringBootApplication
+public class MindtraceBackendApplication {
+
+	public static void main(String[] args) {
+		SpringApplication.run(MindtraceBackendApplication.class, args);
+	}
+
+}
